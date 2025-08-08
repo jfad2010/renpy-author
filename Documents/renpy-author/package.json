@@ -1,0 +1,56 @@
+{
+  "name": "renpy-author",
+  "displayName": "Ren'Py Author",
+  "description": "Simple authoring panel for Ren'Py projects: add dialogue, characters, images, and variables into the right files.",
+  "version": "0.0.1",
+  "publisher": "you",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:renpyAuthor.openPanel",
+    "onCommand:renpyAuthor.insertDialogue",
+    "onCommand:renpyAuthor.addCharacter",
+    "onCommand:renpyAuthor.addImage",
+    "onCommand:renpyAuthor.addVariable",
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "renpyAuthor.openPanel",
+        "title": "Ren'Py Author: Open Panel"
+      },
+      {
+        "command": "renpyAuthor.insertDialogue",
+        "title": "Ren'Py Author: Insert Dialogue"
+      },
+      {
+        "command": "renpyAuthor.addCharacter",
+        "title": "Ren'Py Author: Add Character"
+      },
+      {
+        "command": "renpyAuthor.addImage",
+        "title": "Ren'Py Author: Add Image"
+      },
+      {
+        "command": "renpyAuthor.addVariable",
+        "title": "Ren'Py Author: Add Variable"
+      }
+    ]
+  },
+  "main": "./out/extension.js",
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.2.2",
+    "vsce": "^2.15.0"
+  }
+}
